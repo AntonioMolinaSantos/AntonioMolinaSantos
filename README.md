@@ -1,17 +1,18 @@
 # Antonio Molina
 
-AI forward deployed engineer and fractional CPO / CTO for B2B startups and SMEs.
-20+ years, 30+ products shipped, from CD Projekt RED to founder-CEO of a venture-backed startup.
-I ship, not just advise: product, technology and AI governance owned by one person. Based in Bangkok.
+I help B2B startups and SMEs turn product and AI plans into working software, as a hands-on builder or as their fractional CPO / CTO.
+20+ years, 30+ products shipped, from CD Projekt RED to founder-CEO of a venture-backed startup. Based in Bangkok.
 
 - Website: [antonio-molina.fr](https://www.antonio-molina.fr/en)
 - Book a call: [antonio-molina.fr/en/book](https://www.antonio-molina.fr/en/book)
 
 ## What I do
 
-- **Build:** production software with Claude and Claude Code, from scoped sprint to deployed product, no dev team needed.
-- **Lead:** product strategy, architecture and build-vs-buy calls, 1 to 2 days a week.
-- **Govern:** AI security, compliance and adoption owned at C-level, so teams actually use it, and use it safely.
+- **Build:** scoped sprints that ship a tested, deployed product, built with Claude and Claude Code. Your team owns the code at handover.
+- **Lead:** fractional product and technology leadership, 1 to 2 days a week: strategy, architecture, build-vs-buy.
+- **Govern:** AI risk assessment, an approved-use policy and a rollout your team actually runs, with PDPA and EU AI Act exposure covered.
+
+Recently: a two-sided marketplace, designed, built and deployed solo, now in production.
 
 I run my own practice on an AI console I built: research that cites its sources, and client deliverables rendered from data.
 
